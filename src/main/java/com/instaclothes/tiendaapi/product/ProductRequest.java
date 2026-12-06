@@ -17,7 +17,7 @@ public class ProductRequest {
 
     @NotNull(message = "El stock es obligatorio")
     @PositiveOrZero(message = "El stock no puede ser negativo")
-    private final int stock;
+    private final Integer stock;
 
     @NotBlank(message = "La talla es obligatoria")
     private final String size;
@@ -25,7 +25,7 @@ public class ProductRequest {
     @NotBlank
     private final String color;
 
-    public ProductRequest(String name, BigDecimal price, int stock, String size, String color){
+    public ProductRequest(String name, BigDecimal price, Integer stock, String size, String color){
         this.name = name;
         this.price = price;
         this.stock = stock;
@@ -41,7 +41,7 @@ public class ProductRequest {
         return price;
     }
 
-    public int getStock() {
+    public Integer getStock() {
         return stock;
     }
 
